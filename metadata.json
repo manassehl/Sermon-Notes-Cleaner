@@ -1,0 +1,5 @@
+{
+  "name": "Sermon Notes Cleaner",
+  "description": "A mobile-friendly tool to organize, summarize, and derive action items from your raw sermon notes using Gemini.",
+  "requestFramePermissions": []
+}
